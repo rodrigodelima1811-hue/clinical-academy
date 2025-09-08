@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinical Academy - Estética e Cosmetologia</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+      background-color: #fdf6f0;
+    }
+    header {
+      text-align: center;
+      padding: 0;
+      position: relative;
+    }
+    header img.logo {
+      max-height: 90px;
+      margin-top: 20px;
+      background: rgba(255,255,255,0.8);
+      padding: 10px;
+      border-radius: 10px;
+    }
+    .banner {
+      background: url("https://images.unsplash.com/photo-1587019155385-c3af8d4a1bda") no-repeat center/cover;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    }
+    .banner h1 {
+      font-size: 3em;
+    }
+    nav {
+      background-color: #d8b6a4;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    h1, h2 {
+      color: #7a4a32;
+    }
+    .servicos {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+      width: 280px;
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    footer {
+      background-color: #d8b6a4;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+    form {
+      max-width: 400px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    input, textarea, button {
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background-color: #7a4a32;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #5e3524;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="banner">
+    <div>
+      <img src="logo.png" alt="Clinical Academy Logo" class="logo">
+      <h1>Clinical Academy</h1>
+      <p>Estética e Cosmetologia</p>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <a href="#sobre">Sobre</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#depoimentos">Depoimentos</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre">
+  <h2>Sobre Nós</h2>
+  <img src="https://images.unsplash.com/photo-1600880292089-90e6a0f29a3d" alt="Estética" style="width:80%; max-width:600px; border-radius:10px; margin:20px 0;">
+  <p>Na Clinical Academy, unimos tecnologia e cuidado estético para realçar a sua beleza de forma saudável e natural.</p>
+</section>
+
+<section id="servicos">
+  <h2>Nossos Serviços</h2>
+  <div class="servicos">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1616627981834-922badef2f1e" alt="Hidrolipo">
+      <h3>Hidrolipo</h3>
+      <p>Tratamento estético minimamente invasivo que auxilia na redução de gordura localizada.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36" alt="Limpeza de Pele">
+      <h3>Limpeza de Pele</h3>
+      <p>Remoção profunda de impurezas, renovando e revitalizando sua pele.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1584467735871-8a82b4d04a4d" alt="Massagem">
+      <h3>Massagem Modeladora</h3>
+      <p>Estimula a circulação e ajuda a definir o contorno corporal.</p>
+    </div>
+  </div>
+</section>
+
+<section id="depoimentos">
+  <h2>Depoimentos</h2>
+  <p>"Adorei o atendimento, resultados incríveis!" - Cliente Satisfeita</p>
+  <p>"Equipe atenciosa e muito profissional." - Cliente Feliz</p>
+</section>
+
+<section id="contato">
+  <h2>Fale Conosco</h2>
+  <form>
+    <input type="text" placeholder="Seu Nome" required>
+    <input type="email" placeholder="Seu E-mail" required>
+    <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 Clinical Academy - Estética e Cosmetologia</p>
+</footer>
+
+</body>
+</html>
